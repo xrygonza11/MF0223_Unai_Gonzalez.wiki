@@ -11,4 +11,4 @@ Para la consecución de el proyecto se han tenido que cumplir varios requisitos.
 
 Por otro lado, se han seguido varios pasos para mantenerlo organizado de manera eficiente, dicha organización se puede ver detallada [a continuación](https://github.com/xrygonza11/MF0223_Unai_Gonzalez/wiki/Organizaci%C3%B3n-del-proyecto).  
 
-Finalmente, el proyecto está configurado de manera simple y dicha configuración la tendreis accesible en este enlace.
+Finalmente, el proyecto está configurado de manera simple y dicha configuración la tendreis accesible en este [enlace](https://github.com/xrygonza11/MF0223_Unai_Gonzalez/wiki/Configuraci%C3%B3n).
